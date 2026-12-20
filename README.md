@@ -52,7 +52,7 @@ Explored autonomous nanodrone navigation at IIT Bombay, optimising flight paths 
   <tr>
     <td><b>Development</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=linux,kompass,jenkins,github,html,css&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=linux,kubernetes,docker,jenkins,github,html,css&theme=dark" />
     </td>
   </tr>
 </table>
