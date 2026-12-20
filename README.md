@@ -1,40 +1,63 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1118,40:542333,75:983E4D,100:D96C75&height=155&section=header&text=Eshaan%20Bhardwaj&fontSize=48&fontColor=FFF1F2&animation=fadeIn&fontAlignY=40" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:17191F,75:292329,100:8B3A42&height=150&section=header&text=Eshaan%20Bhardwaj&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2400&pause=1200&color=E88B94&center=true&vCenter=true&width=500&height=36&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2400&pause=1200&color=F08080&center=true&vCenter=true&width=500&height=32&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
   <br/>
-  <a href="https://www.linkedin.com/in/bhardwajeshaan/"><img src="https://img.shields.io/badge/LinkedIn-9F4352?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-2D1B24?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=for-the-badge&color=B85464" />
+  <a href="https://www.linkedin.com/in/bhardwajeshaan/"><img src="https://img.shields.io/badge/LinkedIn-252830?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-252830?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=for-the-badge&color=A34750" />
 </div>
 
+I'm a full-stack software engineer with a habit of questioning how things work, why they work that way, and whether there's a better way.
 
-I'm a full-stack software engineer with a habit of questioning how things work, why they work that way, and whether there's a better way to do them.
+**Some of my favourite problems are the ones nobody has written a ticket for yet.**
 
-Some of my favourite problems are the ones nobody has written a ticket for yet.
+I enjoy finding them, challenging assumptions, experimenting with ideas and building something useful out of them. Sometimes that means writing code. Sometimes it means figuring out why we needed it in the first place.
 
-I enjoy identifying friction, challenging assumptions, experimenting with ideas, and turning them into something useful.
+## 🧩 Problems I've explored
 
-- 🔍 **Problem finder** — I notice the things people have gotten used to working around.
-- 💡 **Innovator** — I like taking ideas from "what if?" to "let me build it."
-- 🧭 **Explorer** — I'm comfortable being a beginner again.
-- ⚙️ **Engineer** — I build things across the stack and wherever else the problem takes me.
+### 🧾 Are we paying for exactly what we ordered and received?
+
+Exploring AI-powered three-way reconciliation across Purchase Orders (POs), Vendor Invoices and Goods Receipt Notes (GRNs) to automate financial verification, identify discrepancies, streamline vendor settlements and flag potential fraud.
+
+`Document Intelligence` `Three-Way Matching` `Anomaly Detection` `AI`
+
+### 🎯 Why should every in-app nudge require a developer?
+
+Worked on a no-code platform that enables product teams to configure, manage and deliver contextual in-app nudges without writing code for every use case. Supporting both manually launched campaigns and real-time interactions triggered by user behaviour.
+
+`No-Code` `Event-Driven Architecture` `WebSockets` `Redis`
+
+### 🛸 How can a drone find its way without human intervention?
+
+Explored autonomous nanodrone navigation at IIT Bombay, optimising flight paths across multiple waypoints and translating mathematical optimisation into real-world autonomous flight.
+
+`Robotics` `Path Optimisation` `ROS` `PX4`
 
 ## 🛠️ My toolbox
 
-**My daily drivers**
+<table>
+  <tr>
+    <td><b>Daily drivers</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,angular&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,dart&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Development</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,html,css,git,github,linux&theme=dark" />
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,angular&theme=dark" />
-</p>
-
-**Other technologies I've worked with**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,dart,flutter,html,css,git,github,linux&perline=11" />
-</p>
-
-Java and Angular are home turf. Everything else is an opportunity to learn.
+Java and Angular are home turf. Give me an interesting problem and I'm happy to be a beginner again.
 
 ## 🧪 Beyond the day job
 
@@ -44,18 +67,9 @@ Things that tend to send me down rabbit holes:
 - 🏗️ System design and software architecture
 - 🚀 Rapid prototyping and hackathons
 - 🔐 Cybersecurity
-- 🏍️ Biking
+- 🏍️ Biking and finding excuses to take the longer route
 
-## 📊 GitHub at a glance
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Eshaan-B&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9" />
-<img width="49%" src="https://streak-stats.demolab.com?user=Eshaan-B&theme=github-dark-blue&hide_border=true&ring=14B8A6&fire=F97316&currStreakLabel=14B8A6" />
-
-</div>
-
-## 🐍 Feeding the snake
+## 🐍 My contributions have a natural predator.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eshaan-B/Eshaan-B/profile-snake/snake-dark.svg">
@@ -70,10 +84,7 @@ Things that tend to send me down rabbit holes:
 
 I'd love to hear about it. Especially if you haven't figured out the solution yet.
 
-[Let's connect ↗](https://www.linkedin.com/in/bhardwajeshaan/)
+[![Let's Connect](https://img.shields.io/badge/Let's_Connect_↗-A34750?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhardwajeshaan/)
 
-<br/>
-
-<sub>And yes, it's Eshaan. Not Ishaan, Ishan or Eshan. 😄</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1118,40:542333,75:983E4D,100:D96C75&height=90&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:17191F,75:292329,100:8B3A42&height=75&section=footer" />
+</div>
