@@ -9,62 +9,46 @@
 </div>
 
 <br/>
+I'm a full-stack software engineer who likes figuring out
+why things work the way they do — and how they could work better.
 
-I'm a full-stack software engineer with a habit of questioning how things work, why they work that way, and whether there's a better way.
-
-**Some of my favourite problems are the ones nobody has written a ticket for yet.**
-
-I enjoy finding them, challenging assumptions, experimenting with ideas and building something useful out of them. Sometimes that means writing code. Sometimes it means figuring out why we needed it in the first place.
+**My favourite problems are the ones nobody has written a ticket for yet.**
 
 ## 🧩 Problems I've explored
 
-### 🧾 Are we paying for exactly what we ordered and received?
+| Problem | Exploration |
+| :--- | :--- |
+| 🧾 Are we paying for what we received? | AI-powered three-way reconciliation of purchase orders, invoices and goods receipts to flag discrepancies and potential fraud. |
+| 🎯 Should every in-app nudge require a developer? | A no-code platform for configuring and delivering event-driven user nudges. |
+| 🛸 Can a drone find its own way? | Autonomous nanodrone navigation and flight path optimisation at IIT Bombay. |
 
-Exploring AI-powered three-way reconciliation across Purchase Orders (POs), Vendor Invoices and Goods Receipt Notes (GRNs) to automate financial verification, identify discrepancies, streamline vendor settlements and flag potential fraud.
+## 🛠️ Toolbox
 
-`Document Intelligence` `Three-Way Matching` `Anomaly Detection` `AI`
+**Daily drivers**
 
-### 🎯 Why should every in-app nudge require a developer?
+<img src="https://skillicons.dev/icons?i=java,angular&theme=dark" />
 
-Worked on a no-code platform that enables product teams to configure, manage and deliver contextual in-app nudges without writing code for every use case. Supporting both manually launched campaigns and real-time interactions triggered by user behaviour.
+**Also worked with**
 
-`No-Code` `Event-Driven Architecture` `WebSockets` `Redis`
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,dart,flutter,html,css,git,github,linux&theme=dark" />
 
-## 🛠️ My toolbox
+## 🧭 Beyond the code
 
-<table>
-  <tr>
-    <td><b>Daily drivers</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,angular&theme=dark" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=ts,java,python,c#&theme=dark" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=linux,kubernetes,docker,jenkins,github,html,css&theme=dark" />
-    </td>
-  </tr>
-</table>
+`AI & Agents` `System Design` `Hackathons` `Cybersecurity` `🏍️ Biking`
 
-Java and Angular are home turf. Give me an interesting problem and I'm happy to be a beginner again.
+## 🐍 Feeding the snake
 
-## 🧪 Beyond the day job
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eshaan-B/Eshaan-B/profile-snake/snake-dark.svg">
+  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Eshaan-B/Eshaan-B/profile-snake/snake.svg">
+</picture>
 
-Things that tend to send me down rabbit holes:
+<div align="center">
 
-- 🤖 Artificial intelligence, agents and automation
-- 🏗️ System design and software architecture
-- 🚀 Rapid prototyping and hackathons
-- 🔐 Cybersecurity
-- 🏍️ Biking and finding excuses to take the longer route
+**Have an interesting problem? [Let's talk ↗](https://www.linkedin.com/in/bhardwajeshaan/)**
 
+
+</div>
 ## 🐍 My contributions have a natural predator.
 
 <picture>
