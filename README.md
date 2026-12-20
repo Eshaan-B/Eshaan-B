@@ -28,12 +28,6 @@ Worked on a no-code platform that enables product teams to configure, manage and
 
 `No-Code` `Event-Driven Architecture` `WebSockets` `Redis`
 
-### 🛸 How can a drone find its way without human intervention?
-
-Explored autonomous nanodrone navigation at IIT Bombay, optimising flight paths across multiple waypoints and translating mathematical optimisation into real-world autonomous flight.
-
-`Robotics` `Path Optimisation` `ROS` `PX4`
-
 ## 🛠️ My toolbox
 
 <table>
