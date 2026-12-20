@@ -7,8 +7,6 @@
   <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=flat-square&color=6366A4" />
 </div>
-
-<br/>
 I'm a full-stack software engineer who likes figuring out
 why things work the way they do — and how they could work better.
 
@@ -47,23 +45,6 @@ why things work the way they do — and how they could work better.
 
 **Have an interesting problem? [Let's talk ↗](https://www.linkedin.com/in/bhardwajeshaan/)**
 
+<sub>It's Eshaan. Not Ishaan, Ishan or Eshan. 😄</sub>
 
 </div>
-## 🐍 My contributions have a natural predator.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eshaan-B/Eshaan-B/profile-snake/snake-dark.svg">
-  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Eshaan-B/Eshaan-B/profile-snake/snake.svg">
-</picture>
-
----
-
-<div align="center">
-
-### Have an interesting problem?
-
-I'd love to hear about it. Especially if you haven't figured out the solution yet.
-
-[![Let's Connect](https://img.shields.io/badge/Let's_Connect_↗-A34750?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhardwajeshaan/)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E293B,75:373B65,100:6366A4&height=80&section=footer" /></div>
