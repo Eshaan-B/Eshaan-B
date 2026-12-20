@@ -46,13 +46,13 @@ Explored autonomous nanodrone navigation at IIT Bombay, optimising flight paths 
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,dart&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=ts,java,python,c#&theme=dark" />
     </td>
   </tr>
   <tr>
     <td><b>Development</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=flutter,html,css,git,github,linux&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=linux,kompass,jenkins,github,html,css&theme=dark" />
     </td>
   </tr>
 </table>
