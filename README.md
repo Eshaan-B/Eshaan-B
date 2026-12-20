@@ -1,20 +1,13 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:14B8A6&height=200&section=header&text=Eshaan%20Bhardwaj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2500&pause=1200&color=14B8A6&center=true&vCenter=true&width=500&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
-</a>
-
-<br/><br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhardwajeshaan/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eshaan-B)
-![Profile Views](https://komarev.com/ghpvc/?username=Eshaan-B&style=for-the-badge&color=0d9488)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1118,40:542333,75:983E4D,100:D96C75&height=155&section=header&text=Eshaan%20Bhardwaj&fontSize=48&fontColor=FFF1F2&animation=fadeIn&fontAlignY=40" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2400&pause=1200&color=E88B94&center=true&vCenter=true&width=500&height=36&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
+  <br/>
+  <a href="https://www.linkedin.com/in/bhardwajeshaan/"><img src="https://img.shields.io/badge/LinkedIn-9F4352?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-2D1B24?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=for-the-badge&color=B85464" />
 </div>
 
-## 👋 Hey, I'm Eshaan.
 
 I'm a full-stack software engineer with a habit of questioning how things work, why they work that way, and whether there's a better way to do them.
 
@@ -50,8 +43,8 @@ Things that tend to send me down rabbit holes:
 - 🤖 Artificial intelligence, agents and automation
 - 🏗️ System design and software architecture
 - 🚀 Rapid prototyping and hackathons
-- 🛸 Robotics and autonomous systems
 - 🔐 Cybersecurity
+- 🏍️ Biking
 
 ## 📊 GitHub at a glance
 
@@ -83,6 +76,4 @@ I'd love to hear about it. Especially if you haven't figured out the solution ye
 
 <sub>And yes, it's Eshaan. Not Ishaan, Ishan or Eshan. 😄</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:14B8A6&height=100&section=footer" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1118,40:542333,75:983E4D,100:D96C75&height=90&section=footer" />
