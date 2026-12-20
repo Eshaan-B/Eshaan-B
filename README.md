@@ -1,12 +1,14 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:17191F,75:292329,100:8B3A42&height=150&section=header&text=Eshaan%20Bhardwaj&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E293B,75:373B65,100:6366A4&height=160&section=header&text=Eshaan%20Bhardwaj&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=40" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2400&pause=1200&color=F08080&center=true&vCenter=true&width=500&height=32&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2400&pause=1200&color=A5B4FC&center=true&vCenter=true&width=500&height=34&lines=Engineer+by+profession.;Problem+solver+by+instinct.;Explorer+by+choice.;Always+questioning+the+obvious." />
   <br/>
-  <a href="https://www.linkedin.com/in/bhardwajeshaan/"><img src="https://img.shields.io/badge/LinkedIn-252830?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-252830?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=for-the-badge&color=A34750" />
+  <a href="https://www.linkedin.com/in/bhardwajeshaan/"><img src="https://img.shields.io/badge/LinkedIn-334155?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Eshaan-B"><img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Eshaan-B&style=flat-square&color=6366A4" />
 </div>
+
+<br/>
 
 I'm a full-stack software engineer with a habit of questioning how things work, why they work that way, and whether there's a better way.
 
