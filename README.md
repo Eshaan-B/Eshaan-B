@@ -82,5 +82,4 @@ I'd love to hear about it. Especially if you haven't figured out the solution ye
 
 [![Let's Connect](https://img.shields.io/badge/Let's_Connect_↗-A34750?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhardwajeshaan/)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:17191F,75:292329,100:8B3A42&height=75&section=footer" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:1E293B,75:373B65,100:6366A4&height=80&section=footer" /></div>
