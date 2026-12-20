@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: Eshaan-B
           outputs: |
-            dist/snake.svg?color_snake=#0d9488
-            dist/snake-dark.svg?palette=github-dark&color_snake=#14b8a6
+            dist/snake.svg?color_snake=#6366F1&color_dots=#ebedf0,#e0e7ff,#a5b4fc,#818cf8,#4f46e5
+            dist/snake-dark.svg?color_snake=#C4B5FD&color_dots=#161b22,#252740,#373B65,#6366A4,#A5B4FC
 
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
